@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Print Queue Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🖨️ Print Queue Simulator</h1>
+    <p>FIFO Queue Implementation</p>
+</header>
+
+<main class="container">
+
+    <!-- Add Job -->
+    <section class="card">
+        <h2>Add Print Job</h2>
+        <input type="text" id="jobName" placeholder="Document Name">
+        <input type="number" id="pages" placeholder="Pages">
+        <button onclick="enqueue()">Add to Queue</button>
+    </section>
+
+    <!-- Process Job -->
+    <section class="card">
+        <h2>Process Job</h2>
+        <button onclick="dequeue()" class="process">Print Next Job</button>
+        <p id="currentJob"></p>
+    </section>
+
+    <!-- Queue Display -->
+    <section class="card">
+        <div class="top">
+            <h2>Queue</h2>
+            <span id="count" class="badge">0</span>
+        </div>
+
+        <ul id="queueList"></ul>
+        <div id="empty">No jobs in queue</div>
+    </section>
+
+    <!-- Status -->
+    <section class="card">
+        <h2>Status</h2>
+        <p id="status">System Ready</p>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
